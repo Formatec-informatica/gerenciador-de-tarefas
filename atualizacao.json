@@ -1,14 +1,14 @@
 {
   "versao": "1.6",
-  "notas": "Gerenciador de Tarefas 1.6\n- O Modo avançado abre mais rápido e mais leve; o Modo clássico só abre quando você escolhe no botão.\n- Menu lateral: Início e Computador abrem direto pelo item do menu, Inicialização foi para Limpeza e otimização e dois cliques mostram ou ocultam os submenus.\n- Janela de espera em todas as ações demoradas, com tempo e Cancelar.\n- Recuperar arquivos: a pré-visualização funciona durante a recuperação, as unidades aparecem com o ícone do Windows e os botões de recuperar só aparecem quando há arquivos encontrados.\n- Gerenciador de Discos: novo botão Ocultar unidade para partições do sistema (EFI, Recuperação) que aparecem com letra no Explorador.\n- Windows 11: ISO e unidade numa só etapa; a unidade só é apagada depois de Iniciar Atualização ou Formatação; a pasta Windows.old é apagada bem mais rápido.\n- Office: os aplicativos aparecem com os ícones oficiais; Print Screen funciona com o programa aberto; Hosts abre com a lista de entradas recolhida.",
+  "notas": "Gerenciador de Tarefas 1.6\n- O Modo avançado abre mais rápido e mais leve; o Modo clássico só abre quando você escolhe no botão.\n- Menu lateral: Início e Computador abrem direto pelo item do menu, Inicialização foi para Limpeza e otimização e dois cliques mostram ou ocultam os submenus.\n- Janela de espera em todas as ações demoradas, com tempo e Cancelar.\n- Recuperar arquivos: a pré-visualização funciona durante a recuperação, as unidades aparecem com o ícone do Windows e os botões de recuperar só aparecem quando há arquivos encontrados.\n- Gerenciador de Discos: novo botão Ocultar unidade para partições do sistema (EFI, Recuperação) que aparecem com letra no Explorador.\n- Windows 11: ISO e unidade numa só etapa; a unidade só é apagada depois de Iniciar Atualização ou Formatação; a pasta Windows.old é apagada bem mais rápido.\n- Office: os aplicativos aparecem com os ícones oficiais; Print Screen funciona com o programa aberto; Hosts abre com a lista de entradas recolhida.\n- Pacote e aplicativos do Office: botão Baixar selecionados cria um instalador só com os aplicativos marcados; Publisher 2021 avulso para quem tem Microsoft 365 ou 2024.",
   "instalador": {
     "url": "https://raw.githubusercontent.com/Formatec-informatica/gerenciador-de-tarefas/main/versao/Instalador_Gerenciador_de_Tarefas.exe",
-    "sha256": "fa6a47573e6fdb8369564b6b41916c1ffb75f2d75751c033a0db794996d92437"
+    "sha256": "7bd9370f0e18bd4f2c34567bf5282f64c7f5891773867c39640e4352cc37c611"
   },
   "portatil": {
     "url": "https://raw.githubusercontent.com/Formatec-informatica/gerenciador-de-tarefas/main/versao/Gerenciador_de_Tarefas_Portatil.exe",
-    "sha256": "25da88baaa83f3519e9bc84a7663fb64cea0369482c11c7ad96dfee7fd56c553"
+    "sha256": "0da75c55dc76eac7a7815745f36264423a42f0871f41c02c2a0cd51c7fe875d2"
   },
   "url": "https://raw.githubusercontent.com/Formatec-informatica/gerenciador-de-tarefas/main/versao/Gerenciador_de_Tarefas_Portatil.exe",
-  "sha256": "25da88baaa83f3519e9bc84a7663fb64cea0369482c11c7ad96dfee7fd56c553"
+  "sha256": "0da75c55dc76eac7a7815745f36264423a42f0871f41c02c2a0cd51c7fe875d2"
 }
