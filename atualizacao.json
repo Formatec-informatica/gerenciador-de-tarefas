@@ -1,14 +1,14 @@
 {
-  "versao": "1.6",
-  "notas": "Gerenciador de Tarefas 1.6\n- O Modo avançado abre mais rápido e mais leve; o Modo clássico só abre quando você escolhe no botão.\n- Menu lateral: Início e Computador abrem direto pelo item do menu, Inicialização foi para Limpeza e otimização e dois cliques mostram ou ocultam os submenus.\n- Janela de espera em todas as ações demoradas, com tempo e Cancelar.\n- Recuperar arquivos: a pré-visualização funciona durante a recuperação, as unidades aparecem com o ícone do Windows e os botões de recuperar só aparecem quando há arquivos encontrados.\n- Gerenciador de Discos: novo botão Ocultar unidade para partições do sistema (EFI, Recuperação) que aparecem com letra no Explorador.\n- Windows 11: ISO e unidade numa só etapa; a unidade só é apagada depois de Iniciar Atualização ou Formatação; a pasta Windows.old é apagada bem mais rápido.\n- Office: os aplicativos aparecem com os ícones oficiais; Print Screen funciona com o programa aberto; Hosts abre com a lista de entradas recolhida.\n- Pacote e aplicativos do Office: botão Baixar selecionados cria um instalador só com os aplicativos marcados; Publisher 2021 avulso para quem tem Microsoft 365 ou 2024.",
+  "versao": "1.7",
+  "notas": "Gerenciador de Tarefas 1.7\n- Remover Programas: ao escolher um programa na segunda lupa, a lista mostra só as partes dele; edições diferentes do mesmo programa (ex.: CorelDRAW X6 e 2026) não se misturam mais.\n- Windows 11: com unidade virtual escolhida, o Setup da ISO abre sem aviso de apagar e sem apagar nada, e uma ISO que já estava montada também funciona.",
   "instalador": {
     "url": "https://raw.githubusercontent.com/Formatec-informatica/gerenciador-de-tarefas/main/versao/Instalador_Gerenciador_de_Tarefas.exe",
-    "sha256": "7bd9370f0e18bd4f2c34567bf5282f64c7f5891773867c39640e4352cc37c611"
+    "sha256": "7d1fee9ceb63d470e056ae1f22b179b37cc998b6d466b2e761ab2a5a7ad7e17d"
   },
   "portatil": {
     "url": "https://raw.githubusercontent.com/Formatec-informatica/gerenciador-de-tarefas/main/versao/Gerenciador_de_Tarefas_Portatil.exe",
-    "sha256": "0da75c55dc76eac7a7815745f36264423a42f0871f41c02c2a0cd51c7fe875d2"
+    "sha256": "f3a018b70a3801a18c8b04f57c020e00af9b524a94d5e23f8fc4945843872d4b"
   },
   "url": "https://raw.githubusercontent.com/Formatec-informatica/gerenciador-de-tarefas/main/versao/Gerenciador_de_Tarefas_Portatil.exe",
-  "sha256": "0da75c55dc76eac7a7815745f36264423a42f0871f41c02c2a0cd51c7fe875d2"
+  "sha256": "f3a018b70a3801a18c8b04f57c020e00af9b524a94d5e23f8fc4945843872d4b"
 }
